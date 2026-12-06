@@ -1,5 +1,10 @@
 # @jaanjah/eslint-config
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** The
+> `@jaanjah/eslint-config` package on npm is deprecated and will not receive
+> updates.
+
 Typescript [ESLint](https://eslint.org/) config for [JaanJah](https://github.com/JaanJah/).
 
 Requires Node 20.x or higher to use.
